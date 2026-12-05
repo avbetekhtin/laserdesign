@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+# ИИ-поисковики и ассистенты — контент открыт для чтения и цитирования
+User-agent: GPTBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://laserdesign.site/sitemap.xml
